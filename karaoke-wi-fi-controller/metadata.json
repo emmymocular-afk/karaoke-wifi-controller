@@ -1,0 +1,10 @@
+{
+  "name": "Karaoke Wi-Fi Controller",
+  "description": "Karaoke player with catalog browser, speech search, and real-time smart phone remote control over Wi-Fi.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
